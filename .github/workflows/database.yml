@@ -1,0 +1,48 @@
+name: MySQL schema checks
+on:
+  push:
+    branches: [develop]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: disposable-ci-only
+          MYSQL_DATABASE: marketplace_test
+        ports:
+          - 3306:3306
+        options: --health-cmd="mysqladmin ping -h localhost" --health-interval=10s --health-timeout=5s --health-retries=15
+    env:
+      MYSQL_PWD: disposable-ci-only
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/001_catalog.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/002_core.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/003_finance.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < tests/database/core.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < tests/database/finance.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/004_identity_import.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/005_order_workflow.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/006_settlement.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/007_topup.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/008_journal_gate.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/009_synthetic_kyc.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/010_immutable_order_items.up.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < tests/database/immutable_order_items.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/010_immutable_order_items.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/009_synthetic_kyc.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/008_journal_gate.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/007_topup.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/006_settlement.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/005_order_workflow.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/004_identity_import.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/003_finance.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/002_core.down.sql
+          mysql -h 127.0.0.1 -u root marketplace_test < migrations/001_catalog.down.sql

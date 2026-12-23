@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: marketplace-api-staging
+    runtime: node
+    plan: free
+    branch: develop
+    buildCommand: npm install --prefix backend
+    startCommand: npm start --prefix backend
+    healthCheckPath: /api/health

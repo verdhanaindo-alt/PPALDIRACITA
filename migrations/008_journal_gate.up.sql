@@ -1,0 +1,1 @@
+CREATE TABLE settlement_journal_approvals (order_id BIGINT UNSIGNED PRIMARY KEY, amount DECIMAL(20,2) NOT NULL CHECK(amount>0), approved_by BIGINT UNSIGNED NOT NULL, approved_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, FOREIGN KEY(order_id) REFERENCES order_settlements(order_id), FOREIGN KEY(approved_by) REFERENCES users(id)) ENGINE=InnoDB;

@@ -1,0 +1,17 @@
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: marketplace_dev
+      MYSQL_USER: marketplace
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in local environment}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in local environment}
+    ports:
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - mysql_dev:/var/lib/mysql
+      - ./migrations/001_catalog.up.sql:/docker-entrypoint-initdb.d/001.sql:ro
+      - ./migrations/002_core.up.sql:/docker-entrypoint-initdb.d/002.sql:ro
+      - ./migrations/003_finance.up.sql:/docker-entrypoint-initdb.d/003.sql:ro
+volumes:
+  mysql_dev:

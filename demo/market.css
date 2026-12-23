@@ -1,0 +1,207 @@
+#market {
+  min-width: 0;
+  overflow: auto;
+}
+#market form,
+.market-row,
+.market-actions {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+#market form,
+.market-row {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  margin: 12px 0;
+  padding: 16px;
+}
+.market-row {
+  align-items: center;
+  justify-content: space-between;
+}
+#market label,
+.market-register label {
+  display: grid;
+  gap: 6px;
+  color: #55443c;
+  font-size: 13px;
+}
+#market select,
+#market input,
+.market-register input {
+  width: 100%;
+  min-width: 100px;
+  max-width: 280px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+#market button,
+.market-register button {
+  width: auto;
+  background: #df490a;
+  color: white;
+  border: 0;
+  padding: 11px 16px;
+  border-radius: 22px;
+  cursor: pointer;
+}
+#market button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.market-register {
+  border: 0;
+  border-radius: 20px;
+  max-width: min(420px, 92vw);
+  padding: 28px;
+}
+.market-register::backdrop {
+  background: #21170e80;
+}
+.market-register label {
+  margin: 16px 0;
+}
+#market [role="alert"],
+.market-register [role="alert"] {
+  color: #b22312;
+  font-weight: bold;
+}
+#market .market-row small {
+  display: block;
+  margin-top: 6px;
+}
+#market table {
+  white-space: nowrap;
+}
+#market .mp-overview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 22px;
+  border-radius: 14px;
+  background: linear-gradient(115deg, #b53508, #ed5609 65%, #ff8423);
+  color: #fff;
+}
+#market .mp-overview h3 {
+  color: white;
+  margin: 6px 0 0;
+  font-size: 24px;
+}
+#market .mp-overview button {
+  background: white;
+  color: #ab3304;
+}
+#market h3 {
+  margin: 24px 0 12px;
+}
+#market .metric strong {
+  overflow-wrap: anywhere;
+  display: block;
+  margin-top: 8px;
+  font-size: clamp(16px, 1.45vw, 22px);
+}
+#market .metric:nth-child(2) {
+  border-color: #eee;
+  border-top-color: #e8a027;
+}
+#market .metric:nth-child(3) {
+  border-color: #eee;
+  border-top-color: #008678;
+}
+#market .metric:nth-child(4) {
+  border-color: #eee;
+  border-top-color: #595bb4;
+}
+#market-error:empty {
+  margin: 10px 0;
+}
+#market label,
+#market .market-row > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 740px) {
+  #market form label,
+  #market form input,
+  #market form select,
+  #lines {
+    width: 100%;
+    max-width: 100%;
+  }
+  #market .metric {
+    min-width: 0;
+  }
+  #market .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+body > nav.ui-mobile {
+  top: auto;
+  height: auto;
+  border-radius: 0;
+}
+@media (max-width: 740px) {
+  #app > nav.retail-sidebar {
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    grid-auto-flow: column;
+    gap: 6px;
+    white-space: nowrap;
+    scrollbar-width: thin;
+  }
+  #app > nav.retail-sidebar .mp-group {
+    display: contents;
+  }
+  #app > nav.retail-sidebar .mp-group strong {
+    display: none;
+  }
+  #app > nav.retail-sidebar button {
+    width: auto;
+    min-width: 105px;
+    background: #fff7f2 !important;
+  }
+  #app > nav.retail-sidebar button[aria-current] {
+    background: #c93d09 !important;
+    color: white !important;
+  }
+  #app > nav.retail-sidebar button svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+@media(min-width:741px){
+ .mp-group{border-bottom:1px solid #eee;padding:6px 0}
+ .mp-group strong{display:block;color:#806757;font-size:11px;letter-spacing:.7px;text-transform:uppercase;padding:8px 10px}
+}
+
+.delivery-detail { margin-top:10px; font-size:14px; overflow-wrap:anywhere }
+.delivery-detail summary { cursor:pointer; color:#15588c; font-weight:600 }
+.shipping-summary, .waybill-head {
+  width:min(100%,460px); padding:16px; border:1px solid #dfe6ee;
+  border-radius:12px; margin:12px 0; background:white; color:#26384e; font-size:14px;
+}
+#order-preview .shipping-summary { margin:16px 0 0 auto }
+.shipping-summary h4 { margin:0; font-size:16px }
+.shipping-summary p,.waybill-head p { margin:6px 0 12px; color:#52647a }
+.shipping-summary > div { display:flex; gap:12px; justify-content:space-between; padding:5px 0; text-align:left }
+.shipping-summary strong { white-space:nowrap; font-variant-numeric:tabular-nums }
+.shipping-summary > div:last-of-type {
+  margin:8px 0; border-top:1px solid #dce4ee; padding-top:12px; font-weight:700; font-size:16px;
+}
+.shipping-summary small { color:#52647a; line-height:1.5; display:block }
+.print-waybill { display:none }
+@media print {
+  body:has(> .print-waybill) > :not(.print-waybill),
+  .print-waybill > summary, .print-waybill button { display:none!important }
+  body > .print-waybill { display:block!important; break-inside:avoid }
+}
+
+#market .market-row small.order-paid { color:#09654d; font-weight:600; background:#ebf8f3; padding:10px; border-radius:8px }
+.sc-confirm:has(.manual-receipt) button { width:100%; margin-top:8px }
+.sc-confirm button.manual-receipt { background:#eef2f7; color:#18324a }

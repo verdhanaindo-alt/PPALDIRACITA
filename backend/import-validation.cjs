@@ -1,0 +1,3 @@
+'use strict';
+function validateCatalog(rows){if(!Array.isArray(rows)||!rows.length)throw Error('empty_catalog');const seen=new Set();return rows.map((r,i)=>{const sku=String(r.SKU??'').trim(),name=String(r['Nama Produk']??'').trim();const money=k=>{const v=String(r[k]??'');if(!/^\d{1,18}(\.\d{1,2})?$/.test(v))throw Error('invalid_money_row_'+(i+2));return v;};const capital=money('Harga Beli (HPP)'),sale=money('Harga Jual');const stock=r['Stok Awal'];if(!sku||sku.length>100||!name||name.length>255||seen.has(sku)||!Number.isSafeInteger(stock)||stock<0)throw Error('invalid_catalog_row_'+(i+2));seen.add(sku);return {sku,name,capital,sale,stock};});}
+module.exports={validateCatalog};

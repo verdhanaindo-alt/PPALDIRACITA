@@ -1,0 +1,3 @@
+'use strict';
+function pool(env=process.env){const mysql=require('mysql2/promise');const connection=env.DATABASE_URL||env.MYSQL_URL;if(!connection)throw Error('DATABASE_URL required');const u=new URL(connection);if(u.protocol!=='mysql:')throw Error('mysql URL required');return mysql.createPool({host:u.hostname,port:Number(u.port||3306),user:decodeURIComponent(u.username),password:decodeURIComponent(u.password),database:decodeURIComponent(u.pathname.slice(1)),connectionLimit:10,supportBigNumbers:true,bigNumberStrings:true,ssl:env.MYSQL_TLS==='1'?{rejectUnauthorized:true,...(env.MYSQL_CA?{ca:env.MYSQL_CA}:{})}:undefined});}
+module.exports={pool};

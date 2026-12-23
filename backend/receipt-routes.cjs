@@ -1,0 +1,3 @@
+'use strict';
+const {session,allowed}=require('./auth.cjs');const {receipt}=require('./receipt-service.cjs');
+async function route(db,req,url,send){const m=url.pathname.match(/^\/api\/orders\/([1-9][0-9]{0,14})\/verify-receipt$/);if(!m)return false;if(req.method!=='POST'){send(405,{error:'method_not_allowed'});return true;}const u=await session(db,(req.headers.authorization||'').match(/^Bearer ([a-f0-9]{64})$/)?.[1]);if(!u){send(401,{error:'unauthorized'});return true;}if(!allowed(u,['SUPER_ADMIN','ADMIN_OPERATIONS'])){send(403,{error:'forbidden'});return true;}try{send(200,await receipt(db,u.id,m[1]));}catch(e){if(e.message==='receipt_conflict')send(409,{error:e.message});else throw e;}return true;}module.exports={route};

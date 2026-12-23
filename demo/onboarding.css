@@ -1,0 +1,36 @@
+.join-card {
+  width:min(680px,94vw); max-width:100%; padding:clamp(18px,4vw,34px);
+  border:1px solid #dce4ef; border-radius:20px; color:#142942;
+  background:white; box-shadow:0 12px 40px #1538650b; overflow-wrap:anywhere;
+}
+dialog.join-card { margin:auto; max-height:92dvh; overflow:auto }
+dialog.join-card::backdrop { background:#10223999; backdrop-filter:blur(3px) }
+#market .join-card { width:min(780px,100%); margin:16px auto }
+.join-card small { color:#ae3b06; font-weight:750; letter-spacing:1.4px }
+.join-card :is(h2,h3) { font-size:clamp(22px,3vw,28px); margin:10px 0 20px }
+.join-card p { font-size:14px; color:#52647a; line-height:1.55 }
+.join-steps { list-style:none; display:flex; gap:8px; padding:0 }
+.join-steps li { flex:1; border-top:4px solid #e4eaf1; padding-top:9px; font-size:13px; color:#617086 }
+.join-steps .reached { color:#ad3800; border-color:#ed5610; font-weight:700 }
+.join-card form,#market .join-card form {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; padding:0;
+  align-items:start; margin:20px 0 0; border:0; box-shadow:none;
+}
+.join-card .wide { grid-column:1/-1 }
+.join-card label,#market .join-card label { display:grid; gap:7px; font-size:14px; color:#283e58; font-weight:600; min-width:0 }
+.join-card input,#market .join-card :is(select,input) { width:100%; max-width:none; min-width:0; border:1px solid #ced8e5; border-radius:9px; padding:12px; background:white; color:#132640; font:400 15px system-ui }
+.join-card :is(input,select):focus { outline:3px solid #ffddc8; border-color:#dc560d }
+.join-card [role=alert] { color:#ab2519; font-size:14px }
+.join-card [role=alert]:empty,.join-card [hidden] { display:none!important }
+.join-actions { display:flex; gap:10px; justify-content:flex-end }
+.join-card button,#market .join-card button { border:0; background:#cc4107; color:white; border-radius:10px; padding:12px 22px; font-weight:700; cursor:pointer }
+.join-card button[type=button],#market .join-card button[type=button] { background:#edf2f8; color:#193650 }
+.join-upload { border:1px dashed #aebed1; border-radius:12px; padding:16px; background:#f7faff }
+.join-upload img { width:100%; max-height:185px; object-fit:contain; margin-bottom:10px }
+#market .join-card .join-check { display:flex; align-items:center; font-weight:400 }
+#market .join-card input[type=checkbox] { width:18px; height:18px; flex:none; accent-color:#cc4107 }
+@media(max-width:600px) {
+  .join-card form,#market .join-card form { grid-template-columns:minmax(0,1fr); gap:13px }
+  .join-steps li { font-size:12px }
+  .join-actions button { flex:1 }
+}

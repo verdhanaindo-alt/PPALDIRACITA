@@ -1,0 +1,3 @@
+# Central catalog API (synthetic development)
+
+All writes are authenticated. SUPER_ADMIN and ADMIN_OPERATIONS may POST /api/admin/catalog/products with sku, name, capitalPrice and salePrice; PATCH /api/admin/catalog/products/:id/prices accepts only capitalPrice and salePrice. Prices are integer simulated IDR, from zero through 1 trillion. Existing order snapshots are not updated. SELLER may GET /api/seller/catalog and PUT /api/seller/catalog/selection with productId and selected (boolean). The seller ID is resolved exclusively from user_sellers using the authenticated user ID. Deselection preserves the relationship and historic order references. These endpoints do not change the SQLite demo UI or support real transactions.

@@ -1,0 +1,2 @@
+# Catalog photo collection
+120 individual English search terms are mapped to SKU. Run node scripts/find-catalog-media.cjs from repository root to collect candidate URLs and attribution via Openverse. The script is resumable and stops on rate limits. Review candidates visually and verify source before publishing. No candidate is automatically represented as actual inventory. No images downloaded or verified by this change.

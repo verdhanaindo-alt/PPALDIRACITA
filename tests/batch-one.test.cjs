@@ -1,0 +1,4 @@
+const test=require('node:test');const assert=require('node:assert/strict');const {hashPassword,verifyPassword,allowed}=require('../backend/auth.cjs');const {validateCatalog}=require('../backend/import-validation.cjs');
+test('password hashing and rejection',()=>{const h=hashPassword('synthetic-password-123');assert.ok(verifyPassword('synthetic-password-123',h));assert.equal(verifyPassword('wrong',h),false);assert.equal(verifyPassword('x','invalid'),false);});
+test('role checks fail closed',()=>{assert.equal(allowed(null,['FINANCE']),false);assert.equal(allowed({roles:['SELLER']},['FINANCE']),false);assert.equal(allowed({roles:['FINANCE']},['FINANCE']),true);});
+test('catalog rejects duplicate and invalid stock',()=>{const r={SKU:'A','Nama Produk':'Synthetic','Harga Beli (HPP)':100,'Harga Jual':150,'Stok Awal':2};assert.equal(validateCatalog([r])[0].stock,2);assert.throws(()=>validateCatalog([r,r]));assert.throws(()=>validateCatalog([{...r,'Stok Awal':-1}]));});

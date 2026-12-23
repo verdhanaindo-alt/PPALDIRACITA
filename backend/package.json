@@ -1,0 +1,12 @@
+{
+  "name": "marketplace-backend",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "import": "node excel-importer.cjs"
+  },
+  "dependencies": {
+    "mysql2": "3.14.5",
+    "exceljs": "4.4.0"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+*.sqlite*
+_backup/
+*.mpbackup
+demo/media-candidates.json

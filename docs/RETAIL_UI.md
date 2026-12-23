@@ -1,0 +1,3 @@
+# Commerce UI Upgrade
+
+Orange responsive storefront with Lucide CDN, persistent-browser product catalogue, product cards, automatic image fallback, dynamic categories, cart drawer and mobile bottom navigation. Admin Product Import now supports single-product add/edit/delete alongside CSV/JSON import. Existing localStorage key `marketplace-admin-catalog-v1` is unchanged. Seller order processing still uses the original `processOrder` with stock/funds checks and snapshot capital pricing. Cart is in-memory and does not trigger orders, wallet debits or real payments; shipping/promo labels are explicitly simulated and rating is unrated. Deletion is blocked during sessions with orders to protect index-based references. CDN icons require network; controls work without the CDN.

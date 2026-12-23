@@ -1,0 +1,2 @@
+# Development read-only API
+Install dependencies in backend/ and set DATABASE_URL to a private development MySQL 8 database with migrations applied. Run npm start. Use a database account with SELECT privileges only. GET /api/health checks connectivity; GET /api/catalog?q=&page=1 returns public catalog fields only. Do not expose a database containing unapproved catalog data. No customer or seller data is returned. Existing static Render demo is unchanged. Authentication and transaction endpoints remain pending.

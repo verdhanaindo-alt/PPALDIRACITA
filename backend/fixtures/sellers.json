@@ -1,0 +1,555 @@
+[
+  {
+    "code": "SELL-0001",
+    "store": "Mandiri Tas Hakim",
+    "verification": "MENUNGGU_REVIEW",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0002",
+    "store": "Sumber Fashion Suryadi",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0003",
+    "store": "Berkah Fashion Halim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0004",
+    "store": "Sentosa Abadi Fauzi",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0005",
+    "store": "Warung Kosmetik Siregar",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0006",
+    "store": "Berkah Abadi Nasution",
+    "verification": "TERVERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0007",
+    "store": "Berkah Elektronik Tampubolon",
+    "verification": "TERVERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0008",
+    "store": "Karya Batik Wulandari",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0009",
+    "store": "Bintang Batik Hartono",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0010",
+    "store": "Maju Mainan Panggabean",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0011",
+    "store": "Galeri Kopi Hakim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0012",
+    "store": "Sinar Sepatu Sembiring",
+    "verification": "TERVERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0013",
+    "store": "Jaya Fashion Susanto",
+    "verification": "MENUNGGU_REVIEW",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0014",
+    "store": "Grosir Nusantara Kusuma",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0015",
+    "store": "Mitra Gadget Sihombing",
+    "verification": "MENUNGGU_REVIEW",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0016",
+    "store": "Maju Kerajinan Hakim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0017",
+    "store": "Toko Otomotif Panggabean",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0018",
+    "store": "Berkah Utama Hakim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0019",
+    "store": "Karya Nusantara Subagyo",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0020",
+    "store": "Cahaya Sembako Fauzi",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0021",
+    "store": "Sumber Fashion Ramadhan",
+    "verification": "MENUNGGU_REVIEW",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0022",
+    "store": "Bintang Sepatu Halim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0023",
+    "store": "Grosir Mainan Hakim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0024",
+    "store": "Pusat Sejahtera Ginting",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0025",
+    "store": "Rumah Kopi Manullang",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0026",
+    "store": "Grosir Sejahtera Yulianto",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0027",
+    "store": "Jaya Prima Nugraha",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0028",
+    "store": "Toko Prima Safitri",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0029",
+    "store": "Maju Abadi Rahmawati",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0030",
+    "store": "Lapak Sejahtera Lestari",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0031",
+    "store": "Sumber Alat Tulis Hidayat",
+    "verification": "MENUNGGU_REVIEW",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0032",
+    "store": "Bintang Sembako Oktaviani",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0033",
+    "store": "Lapak Prima Salim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0034",
+    "store": "Berkah Fashion Anggraini",
+    "verification": "TERVERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0035",
+    "store": "Toko Makmur Budiman",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0036",
+    "store": "Pusat Nusantara Kusuma",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0037",
+    "store": "Sinar Kosmetik Wibowo",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0038",
+    "store": "Pusat Makmur Salim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0039",
+    "store": "Bintang Abadi Sihombing",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0040",
+    "store": "Mitra Prima Manullang",
+    "verification": "MENUNGGU_REVIEW",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0041",
+    "store": "Maju Alat Tulis Ginting",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0042",
+    "store": "Jaya Kerajinan Budiman",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0043",
+    "store": "Karya Kopi Siregar",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0044",
+    "store": "Jaya Elektronik Gunawan",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0045",
+    "store": "Anugerah Sepatu Hidayat",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0046",
+    "store": "Berkah Tas Raharjo",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0047",
+    "store": "Sentosa Sembako Rahmawati",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0048",
+    "store": "Sentosa Batik Setiawan",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0049",
+    "store": "Jaya Tas Rahmawati",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0050",
+    "store": "Toko Buku Anggraini",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0051",
+    "store": "Warung Otomotif Kusuma",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0052",
+    "store": "Rumah Abadi Pratama",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0053",
+    "store": "Warung Fashion Lubis",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0054",
+    "store": "Karya Sejahtera Sihombing",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0055",
+    "store": "Sentosa Nusantara Salim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0056",
+    "store": "Official Sejahtera Hartono",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0057",
+    "store": "Sumber Tas Tampubolon",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0058",
+    "store": "Toko Tas Harahap",
+    "verification": "MENUNGGU_REVIEW",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0059",
+    "store": "Sentosa Mainan Rahmawati",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0060",
+    "store": "Maju Gadget Anggraini",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0061",
+    "store": "Cahaya Aksesoris Ramadhan",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0062",
+    "store": "Rumah Perlengkapan Rumah Lestari",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0063",
+    "store": "Mandiri Perlengkapan Rumah Halim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0064",
+    "store": "Anugerah Nusantara Pratama",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0065",
+    "store": "Maju Prima Safitri",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0066",
+    "store": "Rumah Aksesoris Pertiwi",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0067",
+    "store": "Mitra Tas Permana",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0068",
+    "store": "Maju Sepatu Wulandari",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0069",
+    "store": "Sumber Fashion Subagyo",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0070",
+    "store": "Grosir Herbal Nugraha",
+    "verification": "TERVERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0071",
+    "store": "Sinar Buku Utomo",
+    "verification": "MENUNGGU_REVIEW",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0072",
+    "store": "Grosir Abadi Hakim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0073",
+    "store": "Warung Perlengkapan Rumah Halim",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0074",
+    "store": "Pusat Otomotif Safitri",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0075",
+    "store": "Lapak Batik Safitri",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0076",
+    "store": "Warung Prima Setiawan",
+    "verification": "BELUM_VERIFIKASI",
+    "status": "NONAKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0077",
+    "store": "Warung Makmur Santoso",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0078",
+    "store": "Toko Sejahtera Hidayat",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  },
+  {
+    "code": "SELL-0079",
+    "store": "Maju Kosmetik Raharjo",
+    "verification": "TERVERIFIKASI",
+    "status": "AKTIF",
+    "source": "IMPORT_EXCEL"
+  }
+]

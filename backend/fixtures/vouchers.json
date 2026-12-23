@@ -1,0 +1,407 @@
+[
+  {
+    "sku": "VCR-SHP-050",
+    "name": "Shopee Gift Card Saldo Belanja Rp 50.000",
+    "category": "Belanja & E-Commerce",
+    "capital": 49500,
+    "price": 52000,
+    "stock": 45,
+    "description": "Shopee Gift Card Saldo Belanja Rp 50.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-SHP-100",
+    "name": "Shopee Gift Card Saldo Belanja Rp 100.000",
+    "category": "Belanja & E-Commerce",
+    "capital": 99000,
+    "price": 103500,
+    "stock": 38,
+    "description": "Shopee Gift Card Saldo Belanja Rp 100.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-SHP-250",
+    "name": "Shopee Gift Card Saldo Belanja Rp 250.000",
+    "category": "Belanja & E-Commerce",
+    "capital": 247500,
+    "price": 255000,
+    "stock": 20,
+    "description": "Shopee Gift Card Saldo Belanja Rp 250.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-SHP-500",
+    "name": "Shopee Gift Card Saldo Belanja Rp 500.000",
+    "category": "Belanja & E-Commerce",
+    "capital": 495000,
+    "price": 508000,
+    "stock": 12,
+    "description": "Shopee Gift Card Saldo Belanja Rp 500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-TKP-050",
+    "name": "Tokopedia Gift Card Rp 50.000",
+    "category": "Belanja & E-Commerce",
+    "capital": 49500,
+    "price": 52000,
+    "stock": 50,
+    "description": "Tokopedia Gift Card Rp 50.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-TKP-100",
+    "name": "Tokopedia Gift Card Rp 100.000",
+    "category": "Belanja & E-Commerce",
+    "capital": 99000,
+    "price": 103000,
+    "stock": 40,
+    "description": "Tokopedia Gift Card Rp 100.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-TKP-500",
+    "name": "Tokopedia Gift Card Rp 500.000",
+    "category": "Belanja & E-Commerce",
+    "capital": 495000,
+    "price": 507500,
+    "stock": 15,
+    "description": "Tokopedia Gift Card Rp 500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-TKP-1000",
+    "name": "Tokopedia Gift Card Rp 1.000.000",
+    "category": "Belanja & E-Commerce",
+    "capital": 990000,
+    "price": 1015000,
+    "stock": 8,
+    "description": "Tokopedia Gift Card Rp 1.000.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-AMZ-010",
+    "name": "Amazon Gift Card US Region $10",
+    "category": "Belanja & E-Commerce",
+    "capital": 162000,
+    "price": 175000,
+    "stock": 25,
+    "description": "Amazon Gift Card US Region $10. Wilayah Amerika Serikat. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-AMZ-025",
+    "name": "Amazon Gift Card US Region $25",
+    "category": "Belanja & E-Commerce",
+    "capital": 405000,
+    "price": 430000,
+    "stock": 18,
+    "description": "Amazon Gift Card US Region $25. Wilayah Amerika Serikat. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-AMZ-050",
+    "name": "Amazon Gift Card US Region $50",
+    "category": "Belanja & E-Commerce",
+    "capital": 810000,
+    "price": 855000,
+    "stock": 10,
+    "description": "Amazon Gift Card US Region $50. Wilayah Amerika Serikat. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-AMZ-100",
+    "name": "Amazon Gift Card US Region $100",
+    "category": "Belanja & E-Commerce",
+    "capital": 1620000,
+    "price": 1700000,
+    "stock": 5,
+    "description": "Amazon Gift Card US Region $100. Wilayah Amerika Serikat. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-IDM-050",
+    "name": "E-Voucher Belanja Indomaret Rp 50.000",
+    "category": "Voucher Ritel & Minimarket",
+    "capital": 49000,
+    "price": 51500,
+    "stock": 60,
+    "description": "E-Voucher Belanja Indomaret Rp 50.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-IDM-100",
+    "name": "E-Voucher Belanja Indomaret Rp 100.000",
+    "category": "Voucher Ritel & Minimarket",
+    "capital": 98000,
+    "price": 102000,
+    "stock": 55,
+    "description": "E-Voucher Belanja Indomaret Rp 100.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-ALF-050",
+    "name": "E-Voucher Belanja Alfamart Rp 50.000",
+    "category": "Voucher Ritel & Minimarket",
+    "capital": 49000,
+    "price": 51500,
+    "stock": 58,
+    "description": "E-Voucher Belanja Alfamart Rp 50.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-ALF-100",
+    "name": "E-Voucher Belanja Alfamart Rp 100.000",
+    "category": "Voucher Ritel & Minimarket",
+    "capital": 98000,
+    "price": 102000,
+    "stock": 48,
+    "description": "E-Voucher Belanja Alfamart Rp 100.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-TRM-250",
+    "name": "E-Voucher Transmart Rp 250.000",
+    "category": "Voucher Ritel & Minimarket",
+    "capital": 245000,
+    "price": 253000,
+    "stock": 22,
+    "description": "E-Voucher Transmart Rp 250.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-TRM-500",
+    "name": "E-Voucher Transmart Rp 500.000",
+    "category": "Voucher Ritel & Minimarket",
+    "capital": 490000,
+    "price": 505000,
+    "stock": 14,
+    "description": "E-Voucher Transmart Rp 500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-SUP-500",
+    "name": "E-Voucher Belanja Superindo Rp 500.000",
+    "category": "Voucher Ritel & Minimarket",
+    "capital": 492000,
+    "price": 506000,
+    "stock": 16,
+    "description": "E-Voucher Belanja Superindo Rp 500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-MAP-100",
+    "name": "MAP E-Gift Voucher Rp 100.000",
+    "category": "Fashion & Lifestyle",
+    "capital": 98500,
+    "price": 104000,
+    "stock": 35,
+    "description": "MAP E-Gift Voucher Rp 100.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-MAP-500",
+    "name": "MAP E-Gift Voucher Rp 500.000",
+    "category": "Fashion & Lifestyle",
+    "capital": 492500,
+    "price": 512000,
+    "stock": 15,
+    "description": "MAP E-Gift Voucher Rp 500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-MAP-1000",
+    "name": "MAP E-Gift Voucher Rp 1.000.000",
+    "category": "Fashion & Lifestyle",
+    "capital": 985000,
+    "price": 1020000,
+    "stock": 9,
+    "description": "MAP E-Gift Voucher Rp 1.000.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-UNQ-250",
+    "name": "E-Voucher Belanja UNIQLO Rp 250.000",
+    "category": "Fashion & Lifestyle",
+    "capital": 246000,
+    "price": 255000,
+    "stock": 20,
+    "description": "E-Voucher Belanja UNIQLO Rp 250.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-IKE-1000",
+    "name": "IKEA Gift Card Digital Rp 1.000.000",
+    "category": "Furnitur & Rumah Tangga",
+    "capital": 988000,
+    "price": 1025000,
+    "stock": 7,
+    "description": "IKEA Gift Card Digital Rp 1.000.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-IKE-2000",
+    "name": "IKEA Gift Card Digital Rp 2.000.000",
+    "category": "Furnitur & Rumah Tangga",
+    "capital": 1975000,
+    "price": 2040000,
+    "stock": 4,
+    "description": "IKEA Gift Card Digital Rp 2.000.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-ACE-1500",
+    "name": "AZKO / Ace Hardware E-Voucher Rp 1.500.000",
+    "category": "Furnitur & Rumah Tangga",
+    "capital": 1480000,
+    "price": 1530000,
+    "stock": 6,
+    "description": "AZKO / Ace Hardware E-Voucher Rp 1.500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-GPL-050",
+    "name": "Google Play Gift Card Indonesia Rp 50.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 49000,
+    "price": 52500,
+    "stock": 80,
+    "description": "Google Play Gift Card Indonesia Rp 50.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-GPL-100",
+    "name": "Google Play Gift Card Indonesia Rp 100.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 98000,
+    "price": 104000,
+    "stock": 65,
+    "description": "Google Play Gift Card Indonesia Rp 100.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-GPL-300",
+    "name": "Google Play Gift Card Indonesia Rp 300.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 294000,
+    "price": 309000,
+    "stock": 30,
+    "description": "Google Play Gift Card Indonesia Rp 300.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-GPL-500",
+    "name": "Google Play Gift Card Indonesia Rp 500.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 490000,
+    "price": 512000,
+    "stock": 20,
+    "description": "Google Play Gift Card Indonesia Rp 500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-APL-150",
+    "name": "Apple Gift Card Indonesia Rp 150.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 148000,
+    "price": 156000,
+    "stock": 40,
+    "description": "Apple Gift Card Indonesia Rp 150.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-APL-500",
+    "name": "Apple Gift Card Indonesia Rp 500.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 492000,
+    "price": 515000,
+    "stock": 18,
+    "description": "Apple Gift Card Indonesia Rp 500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-STM-060",
+    "name": "Steam Wallet Code IDR Rp 60.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 59000,
+    "price": 63000,
+    "stock": 90,
+    "description": "Steam Wallet Code IDR Rp 60.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-STM-120",
+    "name": "Steam Wallet Code IDR Rp 120.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 118000,
+    "price": 125000,
+    "stock": 70,
+    "description": "Steam Wallet Code IDR Rp 120.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-STM-400",
+    "name": "Steam Wallet Code IDR Rp 400.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 393000,
+    "price": 412000,
+    "stock": 25,
+    "description": "Steam Wallet Code IDR Rp 400.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-STM-600",
+    "name": "Steam Wallet Code IDR Rp 600.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 590000,
+    "price": 615000,
+    "stock": 15,
+    "description": "Steam Wallet Code IDR Rp 600.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-PSN-200",
+    "name": "PlayStation Store Gift Card IDR Rp 200.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 196000,
+    "price": 206000,
+    "stock": 30,
+    "description": "PlayStation Store Gift Card IDR Rp 200.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-PSN-600",
+    "name": "PlayStation Store Gift Card IDR Rp 600.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 588000,
+    "price": 612000,
+    "stock": 14,
+    "description": "PlayStation Store Gift Card IDR Rp 600.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-PSN-1000",
+    "name": "PlayStation Store Gift Card IDR Rp 1.000.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 980000,
+    "price": 1018000,
+    "stock": 8,
+    "description": "PlayStation Store Gift Card IDR Rp 1.000.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-RBX-100",
+    "name": "Roblox Gift Card Rp 100.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 97000,
+    "price": 104000,
+    "stock": 55,
+    "description": "Roblox Gift Card Rp 100.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-RBX-500",
+    "name": "Roblox Gift Card Rp 500.000",
+    "category": "Voucher Game & Aplikasi",
+    "capital": 485000,
+    "price": 510000,
+    "stock": 16,
+    "description": "Roblox Gift Card Rp 500.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-NFX-120",
+    "name": "Netflix Gift Card Indonesia Rp 120.000",
+    "category": "Streaming & Hiburan",
+    "capital": 117000,
+    "price": 124000,
+    "stock": 42,
+    "description": "Netflix Gift Card Indonesia Rp 120.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-NFX-300",
+    "name": "Netflix Gift Card Indonesia Rp 300.000",
+    "category": "Streaming & Hiburan",
+    "capital": 292000,
+    "price": 308000,
+    "stock": 20,
+    "description": "Netflix Gift Card Indonesia Rp 300.000. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-SPT-055",
+    "name": "Voucher Spotify Premium 1 Bulan",
+    "category": "Streaming & Hiburan",
+    "capital": 52000,
+    "price": 56500,
+    "stock": 60,
+    "description": "Voucher Spotify Premium 1 Bulan. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  },
+  {
+    "sku": "VCR-SPT-165",
+    "name": "Voucher Spotify Premium 3 Bulan",
+    "category": "Streaming & Hiburan",
+    "capital": 156000,
+    "price": 168000,
+    "stock": 35,
+    "description": "Voucher Spotify Premium 3 Bulan. Voucher digital untuk simulasi katalog. Tidak menyertakan kode yang dapat ditukarkan."
+  }
+]

@@ -1,0 +1,15 @@
+'use strict';
+async function transaction(db,fn){const c=await db.getConnection();try{await c.beginTransaction();const result=await fn(c);await c.commit();return result;}catch(e){await c.rollback();throw e;}finally{c.release();}}
+const fail=()=>{throw Error('order_conflict');};
+async function processOrder(db,actor,id){return transaction(db,async c=>{
+ const [orders]=await c.execute('SELECT o.* FROM orders o JOIN user_sellers us ON us.seller_id=o.seller_id WHERE o.id=? AND us.user_id=? FOR UPDATE',[id,actor]);const o=orders[0];if(!o||o.status!=='PAID'||!o.warehouse_id)fail();
+ const [wallet]=await c.execute('SELECT seller_id FROM seller_wallets WHERE seller_id=? FOR UPDATE',[o.seller_id]);if(!wallet.length)fail();
+ const [items]=await c.execute('SELECT product_id,quantity FROM order_items WHERE order_id=? ORDER BY product_id',[id]);if(!items.length)fail();
+ const [funds]=await c.execute('SELECT (SELECT COALESCE(SUM(amount_delta),0) FROM wallet_entries WHERE seller_id=?) - (SELECT COALESCE(SUM(amount),0) FROM seller_holds WHERE seller_id=?) >= (SELECT SUM(quantity*capital_snapshot) FROM order_items WHERE order_id=?) AS enough',[o.seller_id,o.seller_id,id]);if(Number(funds[0].enough)!==1)fail();
+ for(const i of items){const [u]=await c.execute('UPDATE inventory SET quantity=quantity-? WHERE warehouse_id=? AND product_id=? AND quantity>=?',[i.quantity,o.warehouse_id,i.product_id,i.quantity]);if(u.affectedRows!==1)fail();await c.execute('INSERT INTO stock_movements(warehouse_id,product_id,order_id,actor_id,quantity_delta,reason) VALUES(?,?,?,?,?,?)',[o.warehouse_id,i.product_id,id,actor,-i.quantity,'PROCESS_ORDER']);}
+ await c.execute('INSERT INTO wallet_entries(seller_id,amount_delta,reference_key,actor_id) SELECT ?, -SUM(quantity*capital_snapshot), ?, ? FROM order_items WHERE order_id=? HAVING SUM(quantity*capital_snapshot)>0',[o.seller_id,'order-capital:'+id,actor,id]);
+ await c.execute("UPDATE orders SET status='PROCESSING' WHERE id=?",[id]);await c.execute("INSERT INTO audit_events(actor_id,action,entity_type,entity_id) VALUES(?,'PROCESS_ORDER','order',?)",[actor,String(id)]);return {status:'PROCESSING'};
+});}
+const transitions={PROCESSING:'WAREHOUSE_PREPARATION',WAREHOUSE_PREPARATION:'READY_TO_SHIP',READY_TO_SHIP:'SHIPPED',SHIPPED:'IN_TRANSIT',IN_TRANSIT:'DELIVERED'};
+async function ship(db,actor,id,next,tracking){return transaction(db,async c=>{const [rows]=await c.execute('SELECT status FROM orders WHERE id=? FOR UPDATE',[id]);if(!rows.length||transitions[rows[0].status]!==next)fail();if(next==='SHIPPED'){if(typeof tracking!=='string'||!tracking.trim()||tracking.length>128)throw Error('invalid_tracking');await c.execute('INSERT INTO order_shipments(order_id,tracking_number) VALUES(?,?)',[id,tracking.trim()]);}await c.execute('UPDATE orders SET status=? WHERE id=?',[next,id]);await c.execute("INSERT INTO audit_events(actor_id,action,entity_type,entity_id) VALUES(? ,? ,'order',?)",[actor,next,String(id)]);return {status:next};});}
+module.exports={transaction,processOrder,ship};

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#106abf" stop-opacity=".21"/><stop offset="1" stop-color="#003678" stop-opacity=".05"/></linearGradient>
+<linearGradient id="card" x2=".85" y2="1"><stop stop-color="#106abf"/><stop offset="1" stop-color="#003678"/></linearGradient>
+<clipPath id="trim"><rect x="38" y="137" width="564" height="366" rx="36"/></clipPath>
+</defs>
+<rect width="640" height="640" fill="white"/><rect width="640" height="640" fill="url(#bg)"/>
+<g font-family="Arial, sans-serif" fill="#003678">
+<text x="320" y="91" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="5">VOUCHER DIGITAL</text>
+<rect x="46" y="158" width="548" height="365" rx="36" fill="#003678" opacity=".09"/>
+<rect x="41" y="147" width="558" height="365" rx="36" fill="#003678" opacity=".12"/>
+<g clip-path="url(#trim)" fill="white">
+<rect x="38" y="137" width="564" height="366" fill="url(#card)"/>
+<g fill="none" stroke="white" opacity=".1"><circle cx="593" cy="446" r="230" stroke-width="88"/><circle cx="593" cy="446" r="145" stroke-width="34"/><path d="M38 140L575 138 38 410Z" fill="white" opacity=".35"/></g>
+<text x="77" y="228" font-size="55" font-weight="bold" letter-spacing="-1">IKEA</text>
+<g transform="translate(483 176)" fill="none" stroke="white" stroke-width="5" stroke-linejoin="round">
+<rect x="0" y="27" width="76" height="17" rx="4"/><path d="M6 44v37h64V44M38 28v53M38 27C-10 29 10 -21 38 27C66 -21 86 29 38 27Z"/></g>
+<text x="77" y="282" font-size="25">Furnitur</text>
+<path d="M77 319H563" stroke="white" stroke-opacity=".45" stroke-dasharray="7 8" stroke-width="2"/>
+<text x="74" y="409" font-size="64" font-weight="bold" letter-spacing="-2">Rp 1.000.000</text>
+<text x="78" y="464" font-size="19" font-weight="bold" letter-spacing="3">MPTEMU  /  SIMULASI</text></g>
+<text x="320" y="577" text-anchor="middle" font-size="22" letter-spacing="2">VCR-IKE-1000</text></g></svg>

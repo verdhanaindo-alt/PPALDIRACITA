@@ -1,0 +1,9 @@
+'use strict';
+const {randomBytes,createHash,scryptSync,timingSafeEqual}=require('node:crypto');
+const digest=t=>createHash('sha256').update(t).digest('hex');
+function hashPassword(password){if(typeof password!=='string'||password.length<12||password.length>256)throw Error('invalid_password');const salt=randomBytes(16).toString('hex');return 'scrypt:'+salt+':'+scryptSync(password,salt,64).toString('hex');}
+function verifyPassword(password,stored){if(typeof password!=='string'||password.length>256||typeof stored!=='string')return false;const [kind,salt,hash]=stored.split(':');if(kind!=='scrypt'||!/^[a-f0-9]{32}$/.test(salt||'')||!/^[a-f0-9]{128}$/.test(hash||''))return false;return timingSafeEqual(scryptSync(password,salt,64),Buffer.from(hash,'hex'));}
+async function login(db,email,password){if(typeof email!=='string'||email.length>254)return null;const [rows]=await db.execute('SELECT id,password_hash FROM users WHERE email=? AND active=1',[email]);if(!rows.length||!verifyPassword(password,rows[0].password_hash))return null;const token=randomBytes(32).toString('hex');await db.execute('INSERT INTO auth_sessions(token_hash,user_id,expires_at) VALUES(?,?,DATE_ADD(UTC_TIMESTAMP(),INTERVAL 8 HOUR))',[digest(token),rows[0].id]);return token;}
+async function session(db,token){if(typeof token!=='string'||!/^[a-f0-9]{64}$/.test(token))return null;const [rows]=await db.execute('SELECT u.id,r.code FROM auth_sessions s JOIN users u ON u.id=s.user_id JOIN user_roles ur ON ur.user_id=u.id JOIN roles r ON r.id=ur.role_id WHERE s.token_hash=? AND s.expires_at>UTC_TIMESTAMP() AND u.active=1',[digest(token)]);return rows.length?{id:rows[0].id,roles:rows.map(x=>x.code)}:null;}
+function allowed(user,roles){return !!user&&roles.some(r=>user.roles.includes(r));}
+module.exports={hashPassword,verifyPassword,login,session,allowed};

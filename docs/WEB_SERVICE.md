@@ -1,0 +1,2 @@
+# Unified staging service
+Run `npm install --prefix backend` then `npm start --prefix backend`. Set DATABASE_URL or MYSQL_URL for MySQL; existing migrations must be applied first. Without either variable the server serves the browser demo and health endpoint; API writes fail closed. The separate synthetic UI uses /simulation and SQLite as described in DEMO.md. It never posts to the MySQL ledger. Render free filesystem is ephemeral. The existing static deployment is unchanged.

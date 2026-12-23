@@ -6,6 +6,7 @@ on:
       - '.github/workflows/catalog-media.yml'
       - 'scripts/find-catalog-media.cjs'
       - 'demo/media-search.json'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
